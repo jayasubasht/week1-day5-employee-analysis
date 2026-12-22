@@ -42,3 +42,8 @@ jupyter notebook
 - NumPy
 - Matplotlib
 - Jupyter Notebook
+
+## Submission Status
+- Week 1 Day 5 assessment completed.
+- Data cleaning, EDA, visualizations, and reporting completed.
+- Project pushed to GitHub.
