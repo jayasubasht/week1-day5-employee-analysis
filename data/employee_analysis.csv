@@ -1,0 +1,16 @@
+employee_id,name,age,salary,department,city,gender,joining_date,contract,annual_budget
+1,Arun,25.0,35000.0,It,Chennai,Male,2022-01-10,Permanent,
+2,Priya,28.0,50000.0,Hr,Chennai,Female,2021-05-15,Permanent,
+3,Rahul,30.0,60000.0,It,Bangalore,Male,2020-03-20,Contract,
+4,Divya,26.0,45000.0,Finance,Chennai,Female,2022-07-12,Permanent,3000000.0
+5,Suresh,35.0,75000.0,It,Hyderabad,Male,2019-11-05,Permanent,
+6,Kavya,29.0,52000.0,Hr,Bangalore,Female,2021-09-18,Contract,
+7,Manoj,32.0,80000.0,Finance,Chennai,Male,2018-06-25,Permanent,3000000.0
+8,Anu,24.0,30000.0,It,Chennai,Female,2023-02-14,Contract,
+9,Ravi,28.0,65000.0,It,Hyderabad,Male,2020-08-10,Permanent,
+10,Meena,27.0,51000.0,Hr,Chennai,Female,2022-04-21,Permanent,
+11,Kiran,31.0,55000.0,Finance,Bangalore,Male,2021-01-30,Contract,3000000.0
+12,Latha,28.0,48000.0,Hr,Chennai,Female,2020-12-11,Permanent,
+13,Arun,25.0,35000.0,It,Chennai,Male,2022-01-10,Permanent,
+14,John,45.0,91000.0,It,Bangalore,Male,2017-03-15,Permanent,
+15,Nisha,26.0,42000.0,It,Chennai,Female,2022-10-05,Contract,
